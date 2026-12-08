@@ -1,0 +1,9 @@
+{
+  "name": "deen-content-accuracy",
+  "version": "1.0.0",
+  "description": "Verify the Arabic, Bangla translation, grade, and explanation of every Quran verse, hadith, and dua for Deen Er Pothe before building a poster or video. Use this whenever you are about to use an ayat, hadith, or dua in any Deen Er Pothe poster, reel, video, caption, or voiceover — even when the reference looks familiar, even when the text was copied from an earlier post, and even when deen_daily_repeat_check has already passed it. Use it for every new text, every re-used text, and every Bangla translation you are about to publish as verbatim.",
+  "author": {
+    "name": "Md Ayub Mondol",
+    "email": "newmarketonlinebd@gmail.com"
+  }
+}
