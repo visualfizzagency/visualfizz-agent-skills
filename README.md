@@ -6,16 +6,28 @@ Free forever, MIT licensed. Built by [Md Ayub Mondol](https://mdayubmondol.com) 
 
 [![☕ Support Me](https://img.shields.io/badge/%E2%98%95_Support_Me-FFDD00?style=for-the-badge)](https://www.supportkori.com/hellomdayub)
 
+## Install in Claude Code — plugin marketplace
+
+This repo is a Claude Code plugin marketplace. Add it once, then install any skill from the Plugins UI or the command line:
+
+```bash
+/plugin marketplace add visualfizzagency/visualfizz-agent-skills
+/plugin install bangla-hook-script@visualfizz-agent-skills
+/reload-plugins
+```
+
+Replace `bangla-hook-script` with any skill name from the table below, e.g. `/plugin install youtube-thumbnail@visualfizz-agent-skills`.
+
 ## The skills
 
 | Skill | What it does |
 |---|---|
-| `premium-poster-design` | Premium social-media poster design: oversized stacked headlines, tight 2–3 color palettes, duotone grading, cutout portraits, sticker badges. One pattern per poster, type as hero, restraint as the rule. |
-| `social-caption` | Simple, professional captions: short readable sentences, no engagement-bait, no fluff. English-first, with a colloquial Bangla variant included. |
-| `cinematic-ai-video-prompt` | Story-built short AI videos: hook in the first 2 seconds, one message per scene, voiceover in English or Bangla, face-reference discipline, logo-only end card. |
-| `deen-content-accuracy` | Verify every Quran verse, hadith, and dua — Arabic word for word against quran.com/sunnah.com, Bangla verbatim, hadith grade recorded — before it goes on a poster or video. |
-| `bangla-hook-script` | Write and score Bangla hooks and 30–45s scripts: 7 original Bangla hook formulas, VO-first word budgets, and a deterministic Bangla hook scorer that kills bad hooks. |
-| `youtube-thumbnail` | Custom professional 1280×720 YouTube thumbnails with Gemini prompts in Sikhun Surah DNA: cinematic dark photo, yellow hook line, huge glowing name, title↔thumbnail pairing lint. |
+| [`premium-poster-design`](plugins/premium-poster-design/skills/premium-poster-design/SKILL.md) | Premium social-media poster design: oversized stacked headlines, tight 2–3 color palettes, duotone grading, cutout portraits, sticker badges. One pattern per poster, type as hero, restraint as the rule. |
+| [`social-caption`](plugins/social-caption/skills/social-caption/SKILL.md) | Simple, professional captions: short readable sentences, no engagement-bait, no fluff. English-first, with a colloquial Bangla variant included. |
+| [`cinematic-ai-video-prompt`](plugins/cinematic-ai-video-prompt/skills/cinematic-ai-video-prompt/SKILL.md) | Story-built short AI videos: hook in the first 2 seconds, one message per scene, voiceover in English or Bangla, face-reference discipline, logo-only end card. |
+| [`deen-content-accuracy`](plugins/deen-content-accuracy/skills/deen-content-accuracy/SKILL.md) | Verify every Quran verse, hadith, and dua — Arabic word for word against quran.com/sunnah.com, Bangla verbatim, hadith grade recorded — before it goes on a poster or video. |
+| [`bangla-hook-script`](plugins/bangla-hook-script/skills/bangla-hook-script/SKILL.md) | Write and score Bangla hooks and 30–45s scripts: 7 original Bangla hook formulas, VO-first word budgets, and a deterministic Bangla hook scorer that kills bad hooks. |
+| [`youtube-thumbnail`](plugins/youtube-thumbnail/skills/youtube-thumbnail/SKILL.md) | Custom professional 1280×720 YouTube thumbnails with Gemini prompts in Sikhun Surah DNA: cinematic dark photo, yellow hook line, huge glowing name, title↔thumbnail pairing lint. |
 
 ## Standout feature: real Bangla support
 
@@ -29,7 +41,7 @@ The skills follow the [Agent Skills open standard](https://agentskills.io) (`SKI
 
 ```bash
 git clone https://github.com/visualfizzagency/visualfizz-agent-skills.git
-cp -r skills/* ~/.agents/skills/
+cp -r visualfizz-agent-skills/plugins/*/skills/* ~/.agents/skills/
 ```
 
 **Per agent:**
@@ -45,7 +57,7 @@ cp -r skills/* ~/.agents/skills/
 Gemini CLI can also install directly from the repo:
 
 ```bash
-gemini skills install https://github.com/visualfizzagency/visualfizz-agent-skills --path skills/premium-poster-design
+gemini skills install https://github.com/visualfizzagency/visualfizz-agent-skills --path plugins/premium-poster-design/skills/premium-poster-design
 ```
 
 ## Usage
