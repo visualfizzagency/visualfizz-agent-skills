@@ -1,6 +1,6 @@
 # VisualFizz Agent Skills
 
-Three practical skills that make your AI coding agent work like a professional designer, copywriter, and video director — for designers and creators worldwide.
+Six practical skills that make your AI coding agent work like a professional designer, copywriter, and video director — for designers and creators worldwide.
 
 Free forever, MIT licensed. Built by [Md Ayub Mondol](https://mdayubmondol.com) / VisualFizz, a creative advertising and AI-video agency in Dhaka.
 
@@ -13,6 +13,9 @@ Free forever, MIT licensed. Built by [Md Ayub Mondol](https://mdayubmondol.com) 
 | `premium-poster-design` | Premium social-media poster design: oversized stacked headlines, tight 2–3 color palettes, duotone grading, cutout portraits, sticker badges. One pattern per poster, type as hero, restraint as the rule. |
 | `social-caption` | Simple, professional captions: short readable sentences, no engagement-bait, no fluff. English-first, with a colloquial Bangla variant included. |
 | `cinematic-ai-video-prompt` | Story-built short AI videos: hook in the first 2 seconds, one message per scene, voiceover in English or Bangla, face-reference discipline, logo-only end card. |
+| `deen-content-accuracy` | Verify every Quran verse, hadith, and dua — Arabic word for word against quran.com/sunnah.com, Bangla verbatim, hadith grade recorded — before it goes on a poster or video. |
+| `bangla-hook-script` | Write and score Bangla hooks and 30–45s scripts: 7 original Bangla hook formulas, VO-first word budgets, and a deterministic Bangla hook scorer that kills bad hooks. |
+| `youtube-thumbnail` | Custom professional 1280×720 YouTube thumbnails with Gemini prompts in Sikhun Surah DNA: cinematic dark photo, yellow hook line, huge glowing name, title↔thumbnail pairing lint. |
 
 ## Standout feature: real Bangla support
 
