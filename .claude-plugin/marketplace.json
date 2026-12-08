@@ -1,0 +1,45 @@
+{
+  "name": "visualfizz-agent-skills",
+  "owner": {
+    "name": "VisualFizz",
+    "email": "newmarketonlinebd@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "bangla-hook-script",
+      "description": "Write and score Bangla hooks and 30-45s scripts for VisualFizz tool/product videos — 7 original Bangla hook formulas, the hook → problem → demo → result → CTA structure, VO-first word budgets at the Bangla speaking rate, and a deterministic Bangla hook scorer that kills bad hooks. Use this whenever you write a Bangla video script, a first line, a hook, or a voiceover for a VisualFizz tool/product/story video, even if the user only asks for \"a script\" or \"the first line\" and never names this skill. Do NOT use it for Deen Er Pothe Quran/hadith/dua content — that uses deen-content-accuracy instead.",
+      "version": "1.0.0",
+      "source": "./plugins/bangla-hook-script"
+    },
+    {
+      "name": "cinematic-ai-video-prompt",
+      "description": "Write generation prompts for story-built short AI videos (reels, Shorts, TikTok) — hook-first scenes, one message per scene, voiceover lines in English or Bangla inside the prompt, face-reference discipline, and a clean logo-only end card. Use when the user asks for a video prompt, a video concept, a storyboard, or a voiceover script for an AI-generated short video.",
+      "version": "1.0.0",
+      "source": "./plugins/cinematic-ai-video-prompt"
+    },
+    {
+      "name": "deen-content-accuracy",
+      "description": "Verify the Arabic, Bangla translation, grade, and explanation of every Quran verse, hadith, and dua for Deen Er Pothe before building a poster or video. Use this whenever you are about to use an ayat, hadith, or dua in any Deen Er Pothe poster, reel, video, caption, or voiceover — even when the reference looks familiar, even when the text was copied from an earlier post, and even when deen_daily_repeat_check has already passed it. Use it for every new text, every re-used text, and every Bangla translation you are about to publish as verbatim.",
+      "version": "1.0.0",
+      "source": "./plugins/deen-content-accuracy"
+    },
+    {
+      "name": "premium-poster-design",
+      "description": "Design premium social-media posters that look art-directed, not templated — oversized stacked headlines, tight 2-3 color palettes, duotone grading, cutout portraits and sticker badges. Use when the user asks for a poster, banner, thumbnail or social-media visual, in any language. Includes correct Bangla typography (Hind Siliguri, conjuncts, mixed Bengali-Latin lines) as a featured differentiator most design skills ignore.",
+      "version": "1.0.0",
+      "source": "./plugins/premium-poster-design"
+    },
+    {
+      "name": "social-caption",
+      "description": "Write social-media captions that are simple and professional — short readable sentences, no engagement-bait, no fluff, no unnecessary names. Use when the user asks for a caption, post copy, hashtags, or a first comment for Facebook, Instagram, LinkedIn, X or Threads. Includes a Bangla variant (colloquial spoken Bangla) as a bonus.",
+      "version": "1.0.0",
+      "source": "./plugins/social-caption"
+    },
+    {
+      "name": "youtube-thumbnail",
+      "description": "Make a custom professional 1280x720 YouTube thumbnail with Gemini prompted image generation in the user's Sikhun Surah DNA — cinematic dark photo background, yellow hook line on top, huge glowing name in the centre. Use this whenever a YouTube video needs a thumbnail, a thumbnail needs replacing on an old video, a title and thumbnail need linting as a pair, or anyone asks for a thumbnail for MD AYUB MONDOL, Deen Er Pothe, or GTA VI Clips — even if they only say \"thumbnail\", \"cover\", or \"YouTube image\". Never use an auto video-frame thumbnail and never build a thumbnail with PIL or code.",
+      "version": "1.0.0",
+      "source": "./plugins/youtube-thumbnail"
+    }
+  ]
+}
