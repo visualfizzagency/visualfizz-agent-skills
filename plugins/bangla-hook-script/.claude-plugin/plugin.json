@@ -1,0 +1,9 @@
+{
+  "name": "bangla-hook-script",
+  "version": "1.0.0",
+  "description": "Write and score Bangla hooks and 30-45s scripts for VisualFizz tool/product videos — 7 original Bangla hook formulas, the hook → problem → demo → result → CTA structure, VO-first word budgets at the Bangla speaking rate, and a deterministic Bangla hook scorer that kills bad hooks. Use this whenever you write a Bangla video script, a first line, a hook, or a voiceover for a VisualFizz tool/product/story video, even if the user only asks for \"a script\" or \"the first line\" and never names this skill. Do NOT use it for Deen Er Pothe Quran/hadith/dua content — that uses deen-content-accuracy instead.",
+  "author": {
+    "name": "Md Ayub Mondol",
+    "email": "newmarketonlinebd@gmail.com"
+  }
+}
