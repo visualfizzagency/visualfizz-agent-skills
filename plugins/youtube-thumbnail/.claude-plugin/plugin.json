@@ -1,0 +1,9 @@
+{
+  "name": "youtube-thumbnail",
+  "version": "1.0.0",
+  "description": "Make a custom professional 1280x720 YouTube thumbnail with Gemini prompted image generation in the user's Sikhun Surah DNA — cinematic dark photo background, yellow hook line on top, huge glowing name in the centre. Use this whenever a YouTube video needs a thumbnail, a thumbnail needs replacing on an old video, a title and thumbnail need linting as a pair, or anyone asks for a thumbnail for MD AYUB MONDOL, Deen Er Pothe, or GTA VI Clips — even if they only say \"thumbnail\", \"cover\", or \"YouTube image\". Never use an auto video-frame thumbnail and never build a thumbnail with PIL or code.",
+  "author": {
+    "name": "Md Ayub Mondol",
+    "email": "newmarketonlinebd@gmail.com"
+  }
+}
