@@ -1,0 +1,9 @@
+{
+  "name": "cinematic-ai-video-prompt",
+  "version": "1.0.0",
+  "description": "Write generation prompts for story-built short AI videos (reels, Shorts, TikTok) — hook-first scenes, one message per scene, voiceover lines in English or Bangla inside the prompt, face-reference discipline, and a clean logo-only end card. Use when the user asks for a video prompt, a video concept, a storyboard, or a voiceover script for an AI-generated short video.",
+  "author": {
+    "name": "Md Ayub Mondol",
+    "email": "newmarketonlinebd@gmail.com"
+  }
+}
