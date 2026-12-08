@@ -1,0 +1,9 @@
+{
+  "name": "social-caption",
+  "version": "1.0.0",
+  "description": "Write social-media captions that are simple and professional — short readable sentences, no engagement-bait, no fluff, no unnecessary names. Use when the user asks for a caption, post copy, hashtags, or a first comment for Facebook, Instagram, LinkedIn, X or Threads. Includes a Bangla variant (colloquial spoken Bangla) as a bonus.",
+  "author": {
+    "name": "Md Ayub Mondol",
+    "email": "newmarketonlinebd@gmail.com"
+  }
+}
